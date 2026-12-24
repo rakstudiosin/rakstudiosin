@@ -1,0 +1,11 @@
+title: Rak Studios
+description: Maternity, newborn, toddler and family photography in Annanagar, Madurai.
+url: "https://rakstudiosin.github.io"
+baseurl: "/rakstudiosin"
+markdown: kramdown
+permalink: pretty
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+exclude:
+  - README.md

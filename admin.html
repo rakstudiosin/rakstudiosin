@@ -1,9 +1,9 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Rak Studios Manager</title><link rel="stylesheet" href="styles.css"></head><body><main>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Rak Studios Manager</title><link rel="stylesheet" href="assets/css/main.css"></head><body><main>
 <section><h1>Studio Manager</h1><p>Admin endpoint for Rak Studios photo uploads and enquiries.</p>
 <div class="card"><h2>GitHub SSO</h2><p>Production login: Continue with GitHub, allowlist only <strong>rakstudiosin</strong>. Setup required on hosting: GitHub OAuth App, callback URL, client secret in environment variables. No password is stored in this repo.</p><button class="btn" onclick="alert('GitHub SSO setup required on production hosting. See README.md')">Continue with GitHub</button></div>
 <div class="card"><h2>Upload photos</h2><input id="files" type="file" accept="image/*" multiple><select id="cat"><option>maternity</option><option>newborn</option><option>toddler</option><option>family</option><option>whitespace</option></select><input id="caption" placeholder="Caption"><input id="alt" placeholder="Alt text for Google"><button class="btn" id="upload">Upload to gallery</button><div id="list"></div></div>
 <div class="card"><h2>Enquiries</h2><div id="enquiries"></div></div>
-<p><a href="index.html">← Back to website</a></p></section></main>
+<p><a href="./">← Back to website</a></p></section></main>
 <script>
 const get=()=>JSON.parse(localStorage.getItem('rakPhotos')||'[]'),set=v=>localStorage.setItem('rakPhotos',JSON.stringify(v));
 function list(){const p=get();document.getElementById('list').innerHTML=p.map((x,i)=>`<article><img src="${x.src}"><p>${x.category} · ${x.caption||''} · ${x.visible===false?'Hidden':'Visible'}</p><button onclick="toggle(${i})">Show/Hide</button> <button onclick="del(${i})">Delete</button></article>`).join('')||'<p>No uploads yet.</p>';const e=JSON.parse(localStorage.getItem('rakEnquiries')||'[]');enquiries.innerHTML=e.map(x=>`<p><strong>${x.name}</strong> ${x.phone} · ${x.type}<br>${x.msg||''}</p>`).join('')||'<p>No enquiries yet.</p>'}
