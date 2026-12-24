@@ -50,3 +50,7 @@ h1,h2,h3{color:#24352b!important}
 .eyebrow{color:#486252!important}
 .btn{color:#fff!important}.btn.secondary{color:#24352b!important}
 .hero-copy p{color:#33473a!important}
+.btn.secondary{background:#fff!important;color:#24352b!important;border:2px solid #7f9c86!important}
+.mobile-bar{background:#24352b!important}.mobile-bar a{color:#fff!important}
+footer{background:#24352b!important;color:#fff!important}footer a{color:#dce8df!important}
+input::placeholder,textarea::placeholder{color:#66766c!important}
