@@ -36,3 +36,12 @@ article:hover,.card:hover,.trust div:hover{transform:translateY(-6px) scale(1.01
 .photo{transition:transform .45s ease,box-shadow .45s ease}.photo:hover{transform:translateY(-8px) scale(1.02)}
 @keyframes floatIn{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
 section{animation:floatIn .8s ease both}
+
+:root{--bg:#ffffff;--ink:#24352b;--muted:#66766c;--accent:#7f9c86;--sage:#dce8df;--card:#f4f8f5}
+body{background:#fff;color:var(--ink);font-family:Nunito,system-ui,sans-serif}
+h1,h2,h3,.logo{font-family:"Baloo 2",Nunito,sans-serif;letter-spacing:0}
+.hero,section:nth-of-type(even){background:linear-gradient(135deg,#ffffff,#eef5f0)}
+article,.card,.trust div{background:#f4f8f5;border:1px solid #dce8df}
+.btn{background:#7f9c86;color:#fff!important}.btn.secondary{background:#fff;color:#486252!important;border:2px solid #b9cec0}
+.site-header{background:#fff!important}
+.photo:hover,article:hover{transform:translateY(-8px) scale(1.03)}
