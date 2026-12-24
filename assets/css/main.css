@@ -30,3 +30,9 @@ a{color:var(--accent)}.menu-btn,.filters button{color:var(--ink)}
 .menu-btn,.filters button,a{color:var(--ink)!important}.filters button:hover,.menu-btn:hover{color:var(--accent)!important}
 .site-header{background:#fffaf6!important;box-shadow:0 10px 30px rgba(43,33,29,.06)}
 .hero-photo img{object-position:center 28%}
+article,.card,.trust div,.btn,.filters button{transition:transform .35s ease,box-shadow .35s ease,background .35s ease}
+article:hover,.card:hover,.trust div:hover{transform:translateY(-6px) scale(1.015);box-shadow:0 30px 70px rgba(43,33,29,.14)}
+.btn:hover,.filters button:hover{transform:translateY(-2px) scale(1.03)}
+.photo{transition:transform .45s ease,box-shadow .45s ease}.photo:hover{transform:translateY(-8px) scale(1.02)}
+@keyframes floatIn{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+section{animation:floatIn .8s ease both}
