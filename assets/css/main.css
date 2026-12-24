@@ -25,3 +25,5 @@ footer{padding:36px;text-align:center;background:var(--dark);color:#f7e9df}foote
 a{color:var(--accent)}.menu-btn,.filters button{color:var(--ink)}
 .carousel{grid-auto-columns:minmax(220px,28%)}.photo img{aspect-ratio:1/1}
 @keyframes slide{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+.site-header{background:rgba(255,250,246,.98)}section{scroll-margin-top:96px}.hero{background:linear-gradient(135deg,#fffaf6,#f7e9df)}a{color:var(--accent)}
