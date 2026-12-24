@@ -4,9 +4,9 @@ title: Maternity, Newborn, Toddler & Family Photography in Madurai
 description: Rak Studios in Annanagar, Madurai for maternity, newborn, toddler and family photography. Whitespace studio hire also available.
 ---
 
-<section class="hero"><p class="eyebrow">Annanagar, Madurai</p><h1>the urge to capture</h1><p>Maternity, newborn, toddler and family photography — soft, emotional and personal.</p><a class="btn" href="https://wa.me/919791747531?text=Hi%20Rak%20Studios%2C%20I%20would%20like%20to%20enquire%20about%20a%20shoot">WhatsApp enquiry</a> <a class="btn alt" href="https://www.instagram.com/rakstudios.in/">Instagram</a></section>
+<section class="hero"><div class="hero-copy"><p class="eyebrow">Annanagar, Madurai</p><h1>the urge to capture</h1><p>Maternity, newborn, toddler and family photography — soft, emotional and personal.</p><a class="btn" href="https://wa.me/919791747531?text=Hi%20Rak%20Studios%2C%20I%20would%20like%20to%20enquire%20about%20a%20shoot">WhatsApp enquiry</a> <a class="btn alt" href="https://www.instagram.com/rakstudios.in/">Instagram</a></div><div class="hero-photo">{% assign hero = site.data.gallery[5] %}<img src="{{ hero.src }}" alt="{{ hero.alt }}"></div></section>
 
-<section id="services"><h2>Photography in Madurai</h2><div class="grid">
+<section class="trust"><div><strong>Annanagar, Madurai</strong><span>Appointment-only studio</span></div><div><strong>Maternity · Newborn · Toddler · Family</strong><span>All four, not baby-only</span></div><div><strong>Weekday shoots too</strong><span>By appointment</span></div></section><section id="services"><h2>Photography in Madurai</h2><div class="grid">
 <article><h3>Maternity Photography Madurai</h3><p>Best around 28–32 weeks. Gowns, makeup and hair options available.</p></article>
 <article><h3>Newborn Photography Madurai</h3><p>Gentle setups for babies 7–30 days old, with timeless portraits.</p></article>
 <article><h3>Toddler Photography Madurai</h3><p>Sitter and toddler sessions from 4 months, playful and patient.</p></article>
