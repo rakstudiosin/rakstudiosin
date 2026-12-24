@@ -19,3 +19,18 @@ footer{padding:36px;text-align:center;background:var(--sage);color:#f7efe6}foote
 @media(max-width:700px){header{align-items:flex-start;flex-direction:column;gap:12px}nav{gap:14px}.hero{min-height:auto}}
 
 .hero{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}.hero-photo img{width:100%;height:min(72vh,760px);object-fit:cover;border-radius:36px;box-shadow:0 30px 80px rgba(64,88,76,.22)}.trust{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;padding-top:28px;padding-bottom:28px}.trust div{background:#fff;border:1px solid #eadfd2;border-radius:22px;padding:20px}.trust strong{display:block;color:var(--sage)}.trust span{color:var(--muted);font-size:14px}@media(max-width:850px){.hero{grid-template-columns:1fr}.hero-photo img{height:52vh}}
+
+/* Distinguished editorial system */
+:root{--paper:#f7f1e8;--ink:#1f2a24;--sage:#33473c;--moss:#718576;--clay:#c48b7a;--line:#dfd2c2}
+body{background:linear-gradient(180deg,var(--paper),#fffaf3);letter-spacing:.01em}
+header{padding:22px clamp(22px,6vw,76px);background:rgba(247,241,232,.86)}
+.logo{font-size:30px;letter-spacing:-.03em}nav a{font-size:12px;letter-spacing:.16em}
+section{max-width:1320px}
+.hero{min-height:92vh;grid-template-columns:1.02fr .98fr;gap:clamp(36px,6vw,84px);background:radial-gradient(900px 520px at 82% 12%,rgba(196,139,122,.28),transparent 60%),linear-gradient(135deg,#f7f1e8,#eef2ec)}
+h1{font-size:clamp(64px,10vw,142px);letter-spacing:-.055em}
+.hero-copy p{font-size:20px;max-width:560px}
+.hero-photo{position:relative}.hero-photo:before{content:"";position:absolute;inset:28px -18px -18px 28px;border:1px solid var(--clay);border-radius:40px}.hero-photo img{position:relative;border-radius:40px;filter:saturate(.96) contrast(1.02)}
+.btn{padding:16px 28px;box-shadow:0 16px 34px rgba(51,71,60,.18)}.btn:hover{transform:translateY(-1px)}
+article,.card{border-color:var(--line);border-radius:34px;box-shadow:0 24px 60px rgba(51,71,60,.07)}
+.photo{border-radius:34px}.photo img{transition:transform .6s ease}.photo:hover img{transform:scale(1.035)}
+h2{letter-spacing:-.035em}.eyebrow{color:var(--clay)}
