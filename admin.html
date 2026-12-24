@@ -1,12 +1,27 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Rak Studios Manager</title><link rel="stylesheet" href="assets/css/main.css"></head><body><main>
-<section><h1>Studio Manager</h1><p>Admin endpoint for Rak Studios photo uploads and enquiries.</p>
-<div class="card"><h2>GitHub SSO</h2><p>Production login: Continue with GitHub, allowlist only <strong>rakstudiosin</strong>. Setup required on hosting: GitHub OAuth App, callback URL, client secret in environment variables. No password is stored in this repo.</p><button class="btn" onclick="alert('GitHub SSO setup required on production hosting. See README.md')">Continue with GitHub</button></div>
-<div class="card"><h2>Upload photos</h2><input id="files" type="file" accept="image/*" multiple><select id="cat"><option>maternity</option><option>newborn</option><option>toddler</option><option>family</option><option>whitespace</option></select><input id="caption" placeholder="Caption"><input id="alt" placeholder="Alt text for Google"><button class="btn" id="upload">Upload to gallery</button><div id="list"></div></div>
-<div class="card"><h2>Enquiries</h2><div id="enquiries"></div></div>
-<p><a href="./">← Back to website</a></p></section></main>
+---
+layout: default
+title: Studio Manager
+permalink: /admin.html
+---
+<section><p class="eyebrow">Rak Studios admin</p><h1>Studio Manager</h1><p>Customise site text, colours, services, pricing, FAQ and gallery. Export JSON and commit to <code>_data/</code>, or ask Pippa to publish. GitHub SSO protects production admin; no secrets in repo.</p>
+<div class="grid">
+<article><h3>Site settings</h3><label>Brand<input id="brand"></label><label>Tagline<input id="tagline"></label><label>Location<input id="location"></label><label>Hero text<textarea id="heroText"></textarea></label><label>WhatsApp number<input id="whatsapp"></label><label>Instagram URL<input id="instagram"></label></article>
+<article><h3>Theme colours</h3><label>Ivory<input type="color" id="ivory"></label><label>Sage<input type="color" id="sage"></label><label>Blush<input type="color" id="blush"></label><label>Rose<input type="color" id="rose"></label><label>Gold<input type="color" id="gold"></label></article>
+<article><h3>Gallery photo</h3><input type="file" id="photoFile" accept="image/*"><label>Category<select id="photoCat"><option>maternity</option><option>newborn</option><option>toddler</option><option>family</option><option>whitespace</option></select></label><label>Caption<input id="photoCaption"></label><label>Alt text<input id="photoAlt"></label><button class="btn" id="addPhoto">Add photo to export</button></article>
+</div>
+<article style="margin-top:22px"><h3>Editable data JSON</h3><p>Services, pricing and FAQ are in <code>_data/services.json</code>, <code>_data/pricing.json</code>, <code>_data/faq.json</code>. Paste/edit below, then export.</p><textarea id="jsonBox" rows="18"></textarea><button class="btn" id="exportBtn">Download site.json</button> <button class="btn alt" id="copyBtn">Copy JSON</button></article>
+<article style="margin-top:22px"><h3>Enquiries in this browser</h3><div id="enquiries"></div></article>
+</section>
 <script>
-const get=()=>JSON.parse(localStorage.getItem('rakPhotos')||'[]'),set=v=>localStorage.setItem('rakPhotos',JSON.stringify(v));
-function list(){const p=get();document.getElementById('list').innerHTML=p.map((x,i)=>`<article><img src="${x.src}"><p>${x.category} · ${x.caption||''} · ${x.visible===false?'Hidden':'Visible'}</p><button onclick="toggle(${i})">Show/Hide</button> <button onclick="del(${i})">Delete</button></article>`).join('')||'<p>No uploads yet.</p>';const e=JSON.parse(localStorage.getItem('rakEnquiries')||'[]');enquiries.innerHTML=e.map(x=>`<p><strong>${x.name}</strong> ${x.phone} · ${x.type}<br>${x.msg||''}</p>`).join('')||'<p>No enquiries yet.</p>'}
-window.toggle=i=>{const p=get();p[i].visible=p[i].visible===false;set(p);list()};window.del=i=>{const p=get();p.splice(i,1);set(p);list()};
-upload.onclick=async()=>{const p=get();for(const f of files.files){const src=await new Promise(r=>{const fr=new FileReader();fr.onload=()=>r(fr.result);fr.readAsDataURL(f)});p.unshift({src,category:cat.value,caption:caption.value,alt:alt.value,visible:true})}set(p);list();alert('Uploaded to gallery preview')};list();
-</script></body></html>
+const defaults={brand:'Rak Studios',tagline:'the urge to capture',location:'Annanagar, Madurai',heroText:'Maternity, newborn, toddler and family photography — soft, emotional and personal.',whatsapp:'919791747531',instagram:'https://www.instagram.com/rakstudios.in/',theme:{ivory:'#fbf7f1',sage:'#40584c',blush:'#e8c8c4',rose:'#b76e79',gold:'#c9a86a'}};
+let gallery=JSON.parse(localStorage.getItem('rakGalleryExport')||'[]');
+function fill(){for(const k of ['brand','tagline','location','heroText','whatsapp','instagram'])document.getElementById(k).value=defaults[k];for(const k in defaults.theme)document.getElementById(k).value=defaults.theme[k];sync()}
+function collect(){return{brand:brand.value,tagline:tagline.value,location:location.value,heroText:heroText.value,whatsapp:whatsapp.value,instagram:instagram.value,theme:{ivory:ivory.value,sage:sage.value,blush:blush.value,rose:rose.value,gold:gold.value},gallery}}
+function sync(){jsonBox.value=JSON.stringify(collect(),null,2)}
+document.querySelectorAll('input,textarea,select').forEach(e=>e.oninput=sync);
+addPhoto.onclick=()=>{const f=photoFile.files[0];if(!f)return alert('Choose photo first');const r=new FileReader();r.onload=()=>{gallery.unshift({category:photoCat.value,caption:photoCaption.value,alt:photoAlt.value,src:r.result});localStorage.setItem('rakGalleryExport',JSON.stringify(gallery));sync();alert('Photo added to export JSON')};r.readAsDataURL(f)};
+exportBtn.onclick=()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([jsonBox.value],{type:'application/json'}));a.download='site.json';a.click()};
+copyBtn.onclick=()=>navigator.clipboard.writeText(jsonBox.value);
+const enq=JSON.parse(localStorage.getItem('rakEnquiries')||'[]');enquiries.innerHTML=enq.length?enq.map(e=>`<p><strong>${e.name}</strong> · ${e.type} · ${e.phone}<br>${e.msg||''}</p>`).join(''):'<p>No enquiries saved in this browser yet.</p>';
+fill();
+</script>
