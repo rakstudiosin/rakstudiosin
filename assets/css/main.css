@@ -45,3 +45,8 @@ article,.card,.trust div{background:#f4f8f5;border:1px solid #dce8df}
 .btn{background:#7f9c86;color:#fff!important}.btn.secondary{background:#fff;color:#486252!important;border:2px solid #b9cec0}
 .site-header{background:#fff!important}
 .photo:hover,article:hover{transform:translateY(-8px) scale(1.03)}
+body,main,section,article,p,li,label{color:#24352b!important}
+h1,h2,h3{color:#24352b!important}
+.eyebrow{color:#486252!important}
+.btn{color:#fff!important}.btn.secondary{color:#24352b!important}
+.hero-copy p{color:#33473a!important}
