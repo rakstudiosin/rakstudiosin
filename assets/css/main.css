@@ -27,3 +27,6 @@ a{color:var(--accent)}.menu-btn,.filters button{color:var(--ink)}
 @keyframes slide{from{transform:translateX(0)}to{transform:translateX(-50%)}}
 
 .site-header{background:rgba(255,250,246,.98)}section{scroll-margin-top:96px}.hero{background:linear-gradient(135deg,#fffaf6,#f7e9df)}a{color:var(--accent)}
+.menu-btn,.filters button,a{color:var(--ink)!important}.filters button:hover,.menu-btn:hover{color:var(--accent)!important}
+.site-header{background:#fffaf6!important;box-shadow:0 10px 30px rgba(43,33,29,.06)}
+.hero-photo img{object-position:center 28%}
