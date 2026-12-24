@@ -18,3 +18,9 @@
 8. Analytics: GA4/Search Console, WhatsApp click tracking, enquiry conversion.
 9. Content: Madurai guides, price guide, what-to-wear, newborn safety, toddler milestones.
 10. Social: Instagram sync, Reels embeds, Facebook Page link, share cards/OpenGraph.
+
+## Photography website deep-dive learnings (2026-12-25)
+- One page per session with own photos, experience, inclusions, findable price, reviews, FAQ, WhatsApp CTA.
+- Category-led galleries, transparent tiered pricing, calm premium art direction.
+- Sticky mobile Call | WhatsApp | Packages bar added.
+- Instagram sync stopped at Raksha request; use best curated Instagram photos manually where needed.

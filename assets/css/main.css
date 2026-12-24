@@ -34,3 +34,4 @@ h1{font-size:clamp(64px,10vw,142px);letter-spacing:-.055em}
 article,.card{border-color:var(--line);border-radius:34px;box-shadow:0 24px 60px rgba(51,71,60,.07)}
 .photo{border-radius:34px}.photo img{transition:transform .6s ease}.photo:hover img{transform:scale(1.035)}
 h2{letter-spacing:-.035em}.eyebrow{color:var(--clay)}
+.sticky-bar{display:none}@media(max-width:700px){body{padding-bottom:64px}.sticky-bar{display:grid;grid-template-columns:1fr 1fr 1fr;position:fixed;left:12px;right:12px;bottom:12px;z-index:20;background:var(--sage);border-radius:999px;overflow:hidden;box-shadow:0 18px 40px rgba(0,0,0,.22)}.sticky-bar a{color:white;text-align:center;padding:14px 6px;text-decoration:none;font-weight:700}}
