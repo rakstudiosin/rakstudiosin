@@ -24,3 +24,4 @@
 - Category-led galleries, transparent tiered pricing, calm premium art direction.
 - Sticky mobile Call | WhatsApp | Packages bar added.
 - Instagram sync stopped at Raksha request; use best curated Instagram photos manually where needed.
+2026-12-24T22:15:27Z
