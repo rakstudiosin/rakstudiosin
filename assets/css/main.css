@@ -62,3 +62,6 @@ input::placeholder,textarea::placeholder{color:#66766c!important}
 #pricing article{cursor:pointer}
 
 :root{--sage:#7f9c86;--ink:#000;--bg:#fff}body{background:#fff;color:#000}.btn{background:#7f9c86!important;color:#fff!important}footer{background:#000!important;color:#fff!important}
+
+.carousel{grid-auto-columns:minmax(30%,30%)}
+@media(max-width:700px){.carousel{grid-auto-columns:minmax(72%,72%)}}
