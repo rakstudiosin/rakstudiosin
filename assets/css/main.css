@@ -57,3 +57,6 @@ input::placeholder,textarea::placeholder{color:#66766c!important}
 
 .btn.alt{background:#fff!important;color:#24352b!important;border:2px solid #7f9c86!important}
 #pricing article p{line-height:1.9}
+
+.btn{border-radius:999px!important;padding:14px 24px!important;font-weight:900}
+#pricing article{cursor:pointer}
