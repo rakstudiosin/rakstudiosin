@@ -60,3 +60,5 @@ input::placeholder,textarea::placeholder{color:#66766c!important}
 
 .btn{border-radius:999px!important;padding:14px 24px!important;font-weight:900}
 #pricing article{cursor:pointer}
+
+:root{--sage:#7f9c86;--ink:#000;--bg:#fff}body{background:#fff;color:#000}.btn{background:#7f9c86!important;color:#fff!important}footer{background:#000!important;color:#fff!important}
