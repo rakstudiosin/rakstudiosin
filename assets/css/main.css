@@ -65,3 +65,5 @@ input::placeholder,textarea::placeholder{color:#66766c!important}
 
 .carousel{grid-auto-columns:minmax(30%,30%)}
 @media(max-width:700px){.carousel{grid-auto-columns:minmax(72%,72%)}}
+
+.carousel{display:grid!important;grid-template-columns:repeat(3,1fr)!important;overflow-x:auto!important;grid-auto-flow:column!important;grid-auto-columns:calc((100% - 32px)/3)!important}.carousel figure{aspect-ratio:1}
