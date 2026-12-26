@@ -8,4 +8,4 @@ description: All-white creative studio hire in Madurai with lift access, natural
 <section><h2>The Professional Kit</h2><article><p><strong>Strobe:</strong> Godox AD400 Pro<br><strong>Continuous:</strong> Godox VL300<br><strong>Modifiers:</strong> 7ft Impact Parabolic Silver Umbrella, 120cm Octa-Softbox with Honeycomb Grid</p></article></section>
 <section><h2>Backdrop Collection</h2><article><p>Seamless paper: Classic White, Earthy Beige, Professional Gray, Rich Brown<br>Maternity fabrics: 5 premium textures<br>Support: 2 backdrop stands, 2 A-stands</p></article></section>
 <section><h2>Studio Amenities</h2><article><p>Full AC, private makeup room, private restroom, lift access, high-speed Wi-Fi</p></article></section>
-<section><h2>Transparent Pricing</h2><article><p><strong>₹1,500/hour</strong><br>Minimum booking: 2 hours<br>Natural light peak 10 AM–3 PM</p></article></section>
+{% assign price = site.data.pricing.pricing | where: "url", "/whitespace-studio-hire-madurai/" | first %}<section><h2>Transparent Pricing</h2><article><p>{{ price.text }}</p></article></section>

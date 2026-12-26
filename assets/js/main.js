@@ -12,7 +12,7 @@ document.querySelectorAll('.filters button').forEach(b=>b.addEventListener('clic
 }));
 const pkg=document.getElementById('pkg'),hours=document.getElementById('hours'),gown=document.getElementById('gown'),totalEl=document.getElementById('total');
 if(pkg&&hours&&gown&&totalEl){
-  const total=()=>{const v=+pkg.value+(Math.max(0,+hours.value||0)*1500)+(gown.checked?2000:0);totalEl.textContent='\u20B9'+v.toLocaleString('en-IN')};
+  const card=document.getElementById('estimator'),extraRate=+(card?.dataset.extra||1500),gownRate=+(card?.dataset.gown||2000);const total=()=>{const v=+pkg.value+(Math.max(0,+hours.value||0)*extraRate)+(gown.checked?gownRate:0);totalEl.textContent='\u20B9'+v.toLocaleString('en-IN')};
   [pkg,hours,gown].forEach(el=>el.addEventListener('input',total));total();
 }
 const due=document.getElementById('due'),calcDue=document.getElementById('calcDue'),dueOut=document.getElementById('dueOut');

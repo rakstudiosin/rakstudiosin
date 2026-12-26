@@ -110,7 +110,7 @@ content:
     path: _data/pricing.json
     fields:
       - name: pricing
-        label: Pricing cards
+        label: Pricing (home + service pages; Whitespace on its page only)
         type: object
         list:
           collapsible:
