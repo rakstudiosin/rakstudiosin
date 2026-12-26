@@ -1,17 +1,16 @@
 # Rak Studios — Pages CMS configuration
-# Edit at https://pagescms.org after signing in with GitHub
+# Edit at https://app.pagescms.org after signing in with GitHub
 # (account: rakstudiosin) and selecting rakstudiosin/rakstudiosin.
 # Only people with write access to the GitHub repo can save changes.
 # Every save commits to the main branch; GitHub Pages then rebuilds
 # the site (usually 1-10 minutes) — no coding needed.
 #
-# NOTE: media output below includes the /rakstudiosin project path
-# because the test site is rakstudiosin.github.io/rakstudiosin/.
-# When the rakstudios.in custom domain goes live, change output to
-# /assets/gallery or newly uploaded photo paths will break.
+# Media: files stored in assets/gallery, saved in content as
+# /assets/gallery/<file>. Templates use relative_url, so the
+# /rakstudiosin baseurl is added on the test site automatically.
 
 media:
-  - name: gallery
+  - name: gallery-images
     label: Gallery images
     input: assets/gallery
     output: /assets/gallery
@@ -55,7 +54,7 @@ content:
             type: image
             required: true
             options:
-              media: gallery
+              media: gallery-images
 
   - name: site
     label: Site Settings
