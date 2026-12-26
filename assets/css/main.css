@@ -96,3 +96,5 @@ section{animation:none!important;opacity:1!important;transform:none!important}
 
 #photos{display:grid!important;grid-template-columns:repeat(3,1fr)!important;height:auto!important;max-height:none!important;overflow:visible!important}
 #photos .photo{display:block}
+
+.main-nav a{position:relative;transition:color .25s,transform .25s}.main-nav a:after{content:"";position:absolute;left:0;bottom:-6px;width:0;height:3px;border-radius:99px;background:#7a9a83;transition:width .3s}.main-nav a:hover{color:#7a9a83;transform:translateY(-2px)}.main-nav a:hover:after{width:100%}
