@@ -1,0 +1,143 @@
+# Rak Studios — Pages CMS configuration
+# Edit at https://pagescms.org after signing in with GitHub
+# (account: rakstudiosin) and selecting rakstudiosin/rakstudiosin.
+# Only people with write access to the GitHub repo can save changes.
+# Every save commits to the main branch; GitHub Pages then rebuilds
+# the site (usually 1-10 minutes) — no coding needed.
+#
+# NOTE: media output below includes the /rakstudiosin project path
+# because the test site is rakstudiosin.github.io/rakstudiosin/.
+# When the rakstudios.in custom domain goes live, change output to
+# /assets/gallery or newly uploaded photo paths will break.
+
+media:
+  - name: gallery
+    label: Gallery images
+    input: assets/gallery
+    output: /rakstudiosin/assets/gallery
+
+settings:
+  content:
+    merge: true
+
+content:
+  - name: gallery
+    label: Gallery
+    type: file
+    path: _data/gallery.json
+    fields:
+      - name: photos
+        label: Photos (add / remove / reorder; tag each photo)
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{fields.caption}"
+        fields:
+          - name: category
+            label: Category (tag)
+            type: select
+            required: true
+            options:
+              values:
+                - { value: maternity, label: Maternity }
+                - { value: newborn, label: Newborn }
+                - { value: toddler, label: Toddler }
+                - { value: family, label: Family }
+          - name: caption
+            label: Caption
+            type: string
+          - name: alt
+            label: Alt text
+            type: string
+          - name: src
+            label: Photo
+            type: image
+            required: true
+            options:
+              media: gallery
+
+  - name: site
+    label: Site Settings
+    type: file
+    path: _data/site.json
+    fields:
+      - { name: brand, label: Brand, type: string, required: true }
+      - { name: tagline, label: Tagline, type: string }
+      - { name: location, label: Location, type: string }
+      - { name: phone, label: Phone, type: string }
+      - { name: whatsapp, label: WhatsApp number, type: string }
+      - { name: instagram, label: Instagram URL, type: string }
+      - { name: heroText, label: Hero text, type: text }
+      - name: theme
+        label: Theme colours
+        type: object
+        collapsible: true
+        fields:
+          - { name: ivory, label: Ivory, type: color }
+          - { name: sage, label: Sage, type: color }
+          - { name: blush, label: Blush, type: color }
+          - { name: rose, label: Rose, type: color }
+          - { name: gold, label: Gold, type: color }
+      - name: trust
+        label: Trust points
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{fields.title}"
+        fields:
+          - { name: title, label: Title, type: string }
+          - { name: text, label: Text, type: string }
+
+  - name: services
+    label: Services
+    type: file
+    path: _data/services.json
+    fields:
+      - name: services
+        label: Services
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{fields.title}"
+        fields:
+          - { name: title, label: Title, type: string, required: true }
+          - { name: text, label: Text, type: text }
+          - { name: url, label: Page URL, type: string }
+
+  - name: pricing
+    label: Pricing
+    type: file
+    path: _data/pricing.json
+    fields:
+      - name: pricing
+        label: Pricing cards
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{fields.title}"
+        fields:
+          - { name: title, label: Title, type: string, required: true }
+          - name: text
+            label: Details (HTML allowed, e.g. <strong> and <br>)
+            type: text
+          - { name: url, label: Page URL, type: string }
+
+  - name: faq
+    label: FAQ
+    type: file
+    path: _data/faq.json
+    fields:
+      - name: faq
+        label: Questions
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{fields.q}"
+        fields:
+          - { name: q, label: Question, type: string, required: true }
+          - { name: a, label: Answer, type: text }
