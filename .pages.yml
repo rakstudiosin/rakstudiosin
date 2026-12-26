@@ -15,7 +15,7 @@ media:
     label: Gallery images
     input: assets/gallery
     output: /assets/gallery
-    extensions: [jpg, jpeg, png, webp]
+    categories: [image]
 
 settings:
   content:
