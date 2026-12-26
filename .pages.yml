@@ -14,7 +14,7 @@ media:
   - name: gallery
     label: Gallery images
     input: assets/gallery
-    output: /assets/gallery
+    output: assets/gallery
     categories: [image]
 
 settings:
