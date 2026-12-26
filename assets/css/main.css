@@ -93,3 +93,6 @@ section{animation:none!important;opacity:1!important;transform:none!important}
 }
 
 .carousel{display:grid!important;grid-template-columns:repeat(3,1fr)!important;grid-auto-flow:row!important;overflow:visible!important}
+
+#photos{display:grid!important;grid-template-columns:repeat(3,1fr)!important;height:auto!important;max-height:none!important;overflow:visible!important}
+#photos .photo{display:block}

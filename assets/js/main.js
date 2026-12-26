@@ -19,4 +19,4 @@ const due=document.getElementById('due'),calcDue=document.getElementById('calcDu
 if(due&&calcDue&&dueOut){calcDue.addEventListener('click',()=>{if(!due.value)return;const d=new Date(due.value);const start=new Date(d-84*864e5),end=new Date(d-56*864e5);dueOut.textContent=`Suggested maternity shoot window: ${start.toDateString()} to ${end.toDateString()} (about 28\u201332 weeks).`;});}
 const enquiry=document.getElementById('enquiry');
 if(enquiry){enquiry.addEventListener('submit',e=>{e.preventDefault();const data=Object.fromEntries(new FormData(e.target));const all=JSON.parse(localStorage.getItem('rakEnquiries')||'[]');all.push({...data,at:new Date().toISOString()});localStorage.setItem('rakEnquiries',JSON.stringify(all));location.href=`https://wa.me/919791747531?text=${encodeURIComponent('Hi Rak Studios, I am '+data.name+'. Enquiry: '+data.type+'. '+data.msg)}`;});}
-setInterval(()=>{const c=document.querySelector('.carousel');if(c&&!c.matches(':hover')){if(c.scrollLeft+c.clientWidth>=c.scrollWidth-10){c.scrollTo({left:0,behavior:'smooth'})}else{c.scrollBy({left:c.clientWidth/3,behavior:'smooth'})}}},3500);
+
