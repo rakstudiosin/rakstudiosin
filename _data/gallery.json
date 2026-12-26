@@ -599,6 +599,12 @@
       "caption": "Toddler photography in Madurai",
       "alt": "Toddler photography in Madurai by Rak Studios Madurai",
       "src": "/assets/gallery/photo-100.jpg"
+    },
+    {
+      "category": "toddler",
+      "caption": "test",
+      "alt": "test",
+      "src": "/assets/gallery/3a7e86b8-db50-4418-aaff-88b983c8c0d1.png"
     }
   ]
 }
