@@ -1,16 +1,244 @@
 {
   "photos": [
     {
-      "category": "toddler",
-      "caption": "Toddler photography in Madurai",
-      "alt": "Toddler photography in Madurai by Rak Studios Madurai",
-      "src": "/assets/gallery/photo-001.jpg"
+      "category": "maternity",
+      "caption": "Maternity photography in Madurai",
+      "alt": "Maternity photography in Madurai by Rak Studios Madurai",
+      "src": "/assets/gallery/photo-002.jpg"
     },
     {
       "category": "maternity",
       "caption": "Maternity photography in Madurai",
       "alt": "Maternity photography in Madurai by Rak Studios Madurai",
-      "src": "/assets/gallery/photo-002.jpg"
+      "src": "/assets/gallery/photo-005.jpg"
+    },
+    {
+      "category": "maternity",
+      "caption": "Maternity photography in Madurai",
+      "alt": "Maternity photography in Madurai by Rak Studios Madurai",
+      "src": "/assets/gallery/photo-023.jpg"
+    },
+    {
+      "category": "maternity",
+      "caption": "Maternity photography in Madurai",
+      "alt": "Maternity photography in Madurai by Rak Studios Madurai",
+      "src": "/assets/gallery/photo-029.jpg"
+    },
+    {
+      "category": "maternity",
+      "caption": "Maternity photography in Madurai",
+      "alt": "Maternity photography in Madurai by Rak Studios Madurai",
+      "src": "/assets/gallery/photo-030.jpg"
+    },
+    {
+      "category": "maternity",
+      "caption": "Maternity photography in Madurai",
+      "alt": "Maternity photography in Madurai by Rak Studios Madurai",
+      "src": "/assets/gallery/photo-034.jpg"
+    },
+    {
+      "category": "maternity",
+      "caption": "Maternity photography in Madurai",
+      "alt": "Maternity photography in Madurai by Rak Studios Madurai",
+      "src": "/assets/gallery/photo-035.jpg"
+    },
+    {
+      "category": "maternity",
+      "caption": "Maternity photography in Madurai",
+      "alt": "Maternity photography in Madurai by Rak Studios Madurai",
+      "src": "/assets/gallery/photo-040.jpg"
+    },
+    {
+      "category": "maternity",
+      "caption": "Maternity photography in Madurai",
+      "alt": "Maternity photography in Madurai by Rak Studios Madurai",
+      "src": "/assets/gallery/photo-042.jpg"
+    },
+    {
+      "category": "maternity",
+      "caption": "Maternity photography in Madurai",
+      "alt": "Maternity photography in Madurai by Rak Studios Madurai",
+      "src": "/assets/gallery/photo-046.jpg"
+    },
+    {
+      "category": "maternity",
+      "caption": "Maternity photography in Madurai",
+      "alt": "Maternity photography in Madurai by Rak Studios Madurai",
+      "src": "/assets/gallery/photo-051.jpg"
+    },
+    {
+      "category": "maternity",
+      "caption": "Maternity photography in Madurai",
+      "alt": "Maternity photography in Madurai by Rak Studios Madurai",
+      "src": "/assets/gallery/photo-054.jpg"
+    },
+    {
+      "category": "maternity",
+      "caption": "Maternity photography in Madurai",
+      "alt": "Maternity photography in Madurai by Rak Studios Madurai",
+      "src": "/assets/gallery/photo-059.jpg"
+    },
+    {
+      "category": "maternity",
+      "caption": "Maternity photography in Madurai",
+      "alt": "Maternity photography in Madurai by Rak Studios Madurai",
+      "src": "/assets/gallery/photo-060.jpg"
+    },
+    {
+      "category": "maternity",
+      "caption": "Maternity photography in Madurai",
+      "alt": "Maternity photography in Madurai by Rak Studios Madurai",
+      "src": "/assets/gallery/photo-071.jpg"
+    },
+    {
+      "category": "maternity",
+      "caption": "Maternity photography in Madurai",
+      "alt": "Maternity photography in Madurai by Rak Studios Madurai",
+      "src": "/assets/gallery/photo-087.jpg"
+    },
+    {
+      "category": "maternity",
+      "caption": "Maternity photography in Madurai",
+      "alt": "Maternity photography in Madurai by Rak Studios Madurai",
+      "src": "/assets/gallery/photo-092.jpg"
+    },
+    {
+      "category": "maternity",
+      "caption": "Maternity photography in Madurai",
+      "alt": "Maternity photography in Madurai by Rak Studios Madurai",
+      "src": "/assets/gallery/photo-098.jpg"
+    },
+    {
+      "category": "newborn",
+      "caption": "Newborn photography in Madurai",
+      "alt": "Newborn photography in Madurai by Rak Studios Madurai",
+      "src": "/assets/gallery/photo-008.jpg"
+    },
+    {
+      "category": "newborn",
+      "caption": "Newborn photography in Madurai",
+      "alt": "Newborn photography in Madurai by Rak Studios Madurai",
+      "src": "/assets/gallery/photo-017.jpg"
+    },
+    {
+      "category": "newborn",
+      "caption": "Newborn photography in Madurai",
+      "alt": "Newborn photography in Madurai by Rak Studios Madurai",
+      "src": "/assets/gallery/photo-019.jpg"
+    },
+    {
+      "category": "newborn",
+      "caption": "Newborn photography in Madurai",
+      "alt": "Newborn photography in Madurai by Rak Studios Madurai",
+      "src": "/assets/gallery/photo-020.jpg"
+    },
+    {
+      "category": "newborn",
+      "caption": "Newborn photography in Madurai",
+      "alt": "Newborn photography in Madurai by Rak Studios Madurai",
+      "src": "/assets/gallery/photo-025.jpg"
+    },
+    {
+      "category": "newborn",
+      "caption": "Newborn photography in Madurai",
+      "alt": "Newborn photography in Madurai by Rak Studios Madurai",
+      "src": "/assets/gallery/photo-031.jpg"
+    },
+    {
+      "category": "newborn",
+      "caption": "Newborn photography in Madurai",
+      "alt": "Newborn photography in Madurai by Rak Studios Madurai",
+      "src": "/assets/gallery/photo-032.jpg"
+    },
+    {
+      "category": "newborn",
+      "caption": "Newborn photography in Madurai",
+      "alt": "Newborn photography in Madurai by Rak Studios Madurai",
+      "src": "/assets/gallery/photo-038.jpg"
+    },
+    {
+      "category": "newborn",
+      "caption": "Newborn photography in Madurai",
+      "alt": "Newborn photography in Madurai by Rak Studios Madurai",
+      "src": "/assets/gallery/photo-039.jpg"
+    },
+    {
+      "category": "newborn",
+      "caption": "Newborn photography in Madurai",
+      "alt": "Newborn photography in Madurai by Rak Studios Madurai",
+      "src": "/assets/gallery/photo-044.jpg"
+    },
+    {
+      "category": "newborn",
+      "caption": "Newborn photography in Madurai",
+      "alt": "Newborn photography in Madurai by Rak Studios Madurai",
+      "src": "/assets/gallery/photo-045.jpg"
+    },
+    {
+      "category": "newborn",
+      "caption": "Newborn photography in Madurai",
+      "alt": "Newborn photography in Madurai by Rak Studios Madurai",
+      "src": "/assets/gallery/photo-047.jpg"
+    },
+    {
+      "category": "newborn",
+      "caption": "Newborn photography in Madurai",
+      "alt": "Newborn photography in Madurai by Rak Studios Madurai",
+      "src": "/assets/gallery/photo-048.jpg"
+    },
+    {
+      "category": "newborn",
+      "caption": "Newborn photography in Madurai",
+      "alt": "Newborn photography in Madurai by Rak Studios Madurai",
+      "src": "/assets/gallery/photo-050.jpg"
+    },
+    {
+      "category": "newborn",
+      "caption": "Newborn photography in Madurai",
+      "alt": "Newborn photography in Madurai by Rak Studios Madurai",
+      "src": "/assets/gallery/photo-056.jpg"
+    },
+    {
+      "category": "newborn",
+      "caption": "Newborn photography in Madurai",
+      "alt": "Newborn photography in Madurai by Rak Studios Madurai",
+      "src": "/assets/gallery/photo-066.jpg"
+    },
+    {
+      "category": "newborn",
+      "caption": "Newborn photography in Madurai",
+      "alt": "Newborn photography in Madurai by Rak Studios Madurai",
+      "src": "/assets/gallery/photo-072.jpg"
+    },
+    {
+      "category": "newborn",
+      "caption": "Newborn photography in Madurai",
+      "alt": "Newborn photography in Madurai by Rak Studios Madurai",
+      "src": "/assets/gallery/photo-079.jpg"
+    },
+    {
+      "category": "newborn",
+      "caption": "Newborn photography in Madurai",
+      "alt": "Newborn photography in Madurai by Rak Studios Madurai",
+      "src": "/assets/gallery/photo-081.jpg"
+    },
+    {
+      "category": "newborn",
+      "caption": "Newborn photography in Madurai",
+      "alt": "Newborn photography in Madurai by Rak Studios Madurai",
+      "src": "/assets/gallery/photo-085.jpg"
+    },
+    {
+      "category": "newborn",
+      "caption": "Newborn photography in Madurai",
+      "alt": "Newborn photography in Madurai by Rak Studios Madurai",
+      "src": "/assets/gallery/photo-090.jpg"
+    },
+    {
+      "category": "toddler",
+      "caption": "Toddler photography in Madurai",
+      "alt": "Toddler photography in Madurai by Rak Studios Madurai",
+      "src": "/assets/gallery/photo-001.jpg"
     },
     {
       "category": "toddler",
@@ -25,40 +253,10 @@
       "src": "/assets/gallery/photo-004.jpg"
     },
     {
-      "category": "maternity",
-      "caption": "Maternity photography in Madurai",
-      "alt": "Maternity photography in Madurai by Rak Studios Madurai",
-      "src": "/assets/gallery/photo-005.jpg"
-    },
-    {
-      "category": "family",
-      "caption": "Family photography in Madurai",
-      "alt": "Family photography in Madurai by Rak Studios Madurai",
-      "src": "/assets/gallery/photo-006.jpg"
-    },
-    {
       "category": "toddler",
       "caption": "Toddler photography in Madurai",
       "alt": "Toddler photography in Madurai by Rak Studios Madurai",
       "src": "/assets/gallery/photo-007.jpg"
-    },
-    {
-      "category": "newborn",
-      "caption": "Newborn photography in Madurai",
-      "alt": "Newborn photography in Madurai by Rak Studios Madurai",
-      "src": "/assets/gallery/photo-008.jpg"
-    },
-    {
-      "category": "family",
-      "caption": "Family photography in Madurai",
-      "alt": "Family photography in Madurai by Rak Studios Madurai",
-      "src": "/assets/gallery/photo-009.jpg"
-    },
-    {
-      "category": "family",
-      "caption": "Family photography in Madurai",
-      "alt": "Family photography in Madurai by Rak Studios Madurai",
-      "src": "/assets/gallery/photo-010.jpg"
     },
     {
       "category": "toddler",
@@ -71,6 +269,222 @@
       "caption": "Toddler photography in Madurai",
       "alt": "Toddler photography in Madurai by Rak Studios Madurai",
       "src": "/assets/gallery/photo-012.jpg"
+    },
+    {
+      "category": "toddler",
+      "caption": "Toddler photography in Madurai",
+      "alt": "Toddler photography in Madurai by Rak Studios Madurai",
+      "src": "/assets/gallery/photo-018.jpg"
+    },
+    {
+      "category": "toddler",
+      "caption": "Toddler photography in Madurai",
+      "alt": "Toddler photography in Madurai by Rak Studios Madurai",
+      "src": "/assets/gallery/photo-021.jpg"
+    },
+    {
+      "category": "toddler",
+      "caption": "Toddler photography in Madurai",
+      "alt": "Toddler photography in Madurai by Rak Studios Madurai",
+      "src": "/assets/gallery/photo-022.jpg"
+    },
+    {
+      "category": "toddler",
+      "caption": "Toddler photography in Madurai",
+      "alt": "Toddler photography in Madurai by Rak Studios Madurai",
+      "src": "/assets/gallery/photo-024.jpg"
+    },
+    {
+      "category": "toddler",
+      "caption": "Toddler photography in Madurai",
+      "alt": "Toddler photography in Madurai by Rak Studios Madurai",
+      "src": "/assets/gallery/photo-026.jpg"
+    },
+    {
+      "category": "toddler",
+      "caption": "Toddler photography in Madurai",
+      "alt": "Toddler photography in Madurai by Rak Studios Madurai",
+      "src": "/assets/gallery/photo-027.jpg"
+    },
+    {
+      "category": "toddler",
+      "caption": "Toddler photography in Madurai",
+      "alt": "Toddler photography in Madurai by Rak Studios Madurai",
+      "src": "/assets/gallery/photo-028.jpg"
+    },
+    {
+      "category": "toddler",
+      "caption": "Toddler photography in Madurai",
+      "alt": "Toddler photography in Madurai by Rak Studios Madurai",
+      "src": "/assets/gallery/photo-033.jpg"
+    },
+    {
+      "category": "toddler",
+      "caption": "Toddler photography in Madurai",
+      "alt": "Toddler photography in Madurai by Rak Studios Madurai",
+      "src": "/assets/gallery/photo-037.jpg"
+    },
+    {
+      "category": "toddler",
+      "caption": "Toddler photography in Madurai",
+      "alt": "Toddler photography in Madurai by Rak Studios Madurai",
+      "src": "/assets/gallery/photo-043.jpg"
+    },
+    {
+      "category": "toddler",
+      "caption": "Toddler photography in Madurai",
+      "alt": "Toddler photography in Madurai by Rak Studios Madurai",
+      "src": "/assets/gallery/photo-049.jpg"
+    },
+    {
+      "category": "toddler",
+      "caption": "Toddler photography in Madurai",
+      "alt": "Toddler photography in Madurai by Rak Studios Madurai",
+      "src": "/assets/gallery/photo-052.jpg"
+    },
+    {
+      "category": "toddler",
+      "caption": "Toddler photography in Madurai",
+      "alt": "Toddler photography in Madurai by Rak Studios Madurai",
+      "src": "/assets/gallery/photo-055.jpg"
+    },
+    {
+      "category": "toddler",
+      "caption": "Toddler photography in Madurai",
+      "alt": "Toddler photography in Madurai by Rak Studios Madurai",
+      "src": "/assets/gallery/photo-058.jpg"
+    },
+    {
+      "category": "toddler",
+      "caption": "Toddler photography in Madurai",
+      "alt": "Toddler photography in Madurai by Rak Studios Madurai",
+      "src": "/assets/gallery/photo-061.jpg"
+    },
+    {
+      "category": "toddler",
+      "caption": "Toddler photography in Madurai",
+      "alt": "Toddler photography in Madurai by Rak Studios Madurai",
+      "src": "/assets/gallery/photo-063.jpg"
+    },
+    {
+      "category": "toddler",
+      "caption": "Toddler photography in Madurai",
+      "alt": "Toddler photography in Madurai by Rak Studios Madurai",
+      "src": "/assets/gallery/photo-064.jpg"
+    },
+    {
+      "category": "toddler",
+      "caption": "Toddler photography in Madurai",
+      "alt": "Toddler photography in Madurai by Rak Studios Madurai",
+      "src": "/assets/gallery/photo-065.jpg"
+    },
+    {
+      "category": "toddler",
+      "caption": "Toddler photography in Madurai",
+      "alt": "Toddler photography in Madurai by Rak Studios Madurai",
+      "src": "/assets/gallery/photo-067.jpg"
+    },
+    {
+      "category": "toddler",
+      "caption": "Toddler photography in Madurai",
+      "alt": "Toddler photography in Madurai by Rak Studios Madurai",
+      "src": "/assets/gallery/photo-070.jpg"
+    },
+    {
+      "category": "toddler",
+      "caption": "Toddler photography in Madurai",
+      "alt": "Toddler photography in Madurai by Rak Studios Madurai",
+      "src": "/assets/gallery/photo-073.jpg"
+    },
+    {
+      "category": "toddler",
+      "caption": "Toddler photography in Madurai",
+      "alt": "Toddler photography in Madurai by Rak Studios Madurai",
+      "src": "/assets/gallery/photo-074.jpg"
+    },
+    {
+      "category": "toddler",
+      "caption": "Toddler photography in Madurai",
+      "alt": "Toddler photography in Madurai by Rak Studios Madurai",
+      "src": "/assets/gallery/photo-077.jpg"
+    },
+    {
+      "category": "toddler",
+      "caption": "Toddler photography in Madurai",
+      "alt": "Toddler photography in Madurai by Rak Studios Madurai",
+      "src": "/assets/gallery/photo-080.jpg"
+    },
+    {
+      "category": "toddler",
+      "caption": "Toddler photography in Madurai",
+      "alt": "Toddler photography in Madurai by Rak Studios Madurai",
+      "src": "/assets/gallery/photo-082.jpg"
+    },
+    {
+      "category": "toddler",
+      "caption": "Toddler photography in Madurai",
+      "alt": "Toddler photography in Madurai by Rak Studios Madurai",
+      "src": "/assets/gallery/photo-084.jpg"
+    },
+    {
+      "category": "toddler",
+      "caption": "Toddler photography in Madurai",
+      "alt": "Toddler photography in Madurai by Rak Studios Madurai",
+      "src": "/assets/gallery/photo-086.jpg"
+    },
+    {
+      "category": "toddler",
+      "caption": "Toddler photography in Madurai",
+      "alt": "Toddler photography in Madurai by Rak Studios Madurai",
+      "src": "/assets/gallery/photo-089.jpg"
+    },
+    {
+      "category": "toddler",
+      "caption": "Toddler photography in Madurai",
+      "alt": "Toddler photography in Madurai by Rak Studios Madurai",
+      "src": "/assets/gallery/photo-091.jpg"
+    },
+    {
+      "category": "toddler",
+      "caption": "Toddler photography in Madurai",
+      "alt": "Toddler photography in Madurai by Rak Studios Madurai",
+      "src": "/assets/gallery/photo-095.jpg"
+    },
+    {
+      "category": "toddler",
+      "caption": "Toddler photography in Madurai",
+      "alt": "Toddler photography in Madurai by Rak Studios Madurai",
+      "src": "/assets/gallery/photo-096.jpg"
+    },
+    {
+      "category": "toddler",
+      "caption": "Toddler photography in Madurai",
+      "alt": "Toddler photography in Madurai by Rak Studios Madurai",
+      "src": "/assets/gallery/photo-097.jpg"
+    },
+    {
+      "category": "toddler",
+      "caption": "Toddler photography in Madurai",
+      "alt": "Toddler photography in Madurai by Rak Studios Madurai",
+      "src": "/assets/gallery/photo-100.jpg"
+    },
+    {
+      "category": "family",
+      "caption": "Family photography in Madurai",
+      "alt": "Family photography in Madurai by Rak Studios Madurai",
+      "src": "/assets/gallery/photo-006.jpg"
+    },
+    {
+      "category": "family",
+      "caption": "Family photography in Madurai",
+      "alt": "Family photography in Madurai by Rak Studios Madurai",
+      "src": "/assets/gallery/photo-009.jpg"
+    },
+    {
+      "category": "family",
+      "caption": "Family photography in Madurai",
+      "alt": "Family photography in Madurai by Rak Studios Madurai",
+      "src": "/assets/gallery/photo-010.jpg"
     },
     {
       "category": "family",
@@ -97,148 +511,10 @@
       "src": "/assets/gallery/photo-016.jpg"
     },
     {
-      "category": "newborn",
-      "caption": "Newborn photography in Madurai",
-      "alt": "Newborn photography in Madurai by Rak Studios Madurai",
-      "src": "/assets/gallery/photo-017.jpg"
-    },
-    {
-      "category": "toddler",
-      "caption": "Toddler photography in Madurai",
-      "alt": "Toddler photography in Madurai by Rak Studios Madurai",
-      "src": "/assets/gallery/photo-018.jpg"
-    },
-    {
-      "category": "newborn",
-      "caption": "Newborn photography in Madurai",
-      "alt": "Newborn photography in Madurai by Rak Studios Madurai",
-      "src": "/assets/gallery/photo-019.jpg"
-    },
-    {
-      "category": "newborn",
-      "caption": "Newborn photography in Madurai",
-      "alt": "Newborn photography in Madurai by Rak Studios Madurai",
-      "src": "/assets/gallery/photo-020.jpg"
-    },
-    {
-      "category": "toddler",
-      "caption": "Toddler photography in Madurai",
-      "alt": "Toddler photography in Madurai by Rak Studios Madurai",
-      "src": "/assets/gallery/photo-021.jpg"
-    },
-    {
-      "category": "toddler",
-      "caption": "Toddler photography in Madurai",
-      "alt": "Toddler photography in Madurai by Rak Studios Madurai",
-      "src": "/assets/gallery/photo-022.jpg"
-    },
-    {
-      "category": "maternity",
-      "caption": "Maternity photography in Madurai",
-      "alt": "Maternity photography in Madurai by Rak Studios Madurai",
-      "src": "/assets/gallery/photo-023.jpg"
-    },
-    {
-      "category": "toddler",
-      "caption": "Toddler photography in Madurai",
-      "alt": "Toddler photography in Madurai by Rak Studios Madurai",
-      "src": "/assets/gallery/photo-024.jpg"
-    },
-    {
-      "category": "newborn",
-      "caption": "Newborn photography in Madurai",
-      "alt": "Newborn photography in Madurai by Rak Studios Madurai",
-      "src": "/assets/gallery/photo-025.jpg"
-    },
-    {
-      "category": "toddler",
-      "caption": "Toddler photography in Madurai",
-      "alt": "Toddler photography in Madurai by Rak Studios Madurai",
-      "src": "/assets/gallery/photo-026.jpg"
-    },
-    {
-      "category": "toddler",
-      "caption": "Toddler photography in Madurai",
-      "alt": "Toddler photography in Madurai by Rak Studios Madurai",
-      "src": "/assets/gallery/photo-027.jpg"
-    },
-    {
-      "category": "toddler",
-      "caption": "Toddler photography in Madurai",
-      "alt": "Toddler photography in Madurai by Rak Studios Madurai",
-      "src": "/assets/gallery/photo-028.jpg"
-    },
-    {
-      "category": "maternity",
-      "caption": "Maternity photography in Madurai",
-      "alt": "Maternity photography in Madurai by Rak Studios Madurai",
-      "src": "/assets/gallery/photo-029.jpg"
-    },
-    {
-      "category": "maternity",
-      "caption": "Maternity photography in Madurai",
-      "alt": "Maternity photography in Madurai by Rak Studios Madurai",
-      "src": "/assets/gallery/photo-030.jpg"
-    },
-    {
-      "category": "newborn",
-      "caption": "Newborn photography in Madurai",
-      "alt": "Newborn photography in Madurai by Rak Studios Madurai",
-      "src": "/assets/gallery/photo-031.jpg"
-    },
-    {
-      "category": "newborn",
-      "caption": "Newborn photography in Madurai",
-      "alt": "Newborn photography in Madurai by Rak Studios Madurai",
-      "src": "/assets/gallery/photo-032.jpg"
-    },
-    {
-      "category": "toddler",
-      "caption": "Toddler photography in Madurai",
-      "alt": "Toddler photography in Madurai by Rak Studios Madurai",
-      "src": "/assets/gallery/photo-033.jpg"
-    },
-    {
-      "category": "maternity",
-      "caption": "Maternity photography in Madurai",
-      "alt": "Maternity photography in Madurai by Rak Studios Madurai",
-      "src": "/assets/gallery/photo-034.jpg"
-    },
-    {
-      "category": "maternity",
-      "caption": "Maternity photography in Madurai",
-      "alt": "Maternity photography in Madurai by Rak Studios Madurai",
-      "src": "/assets/gallery/photo-035.jpg"
-    },
-    {
       "category": "family",
       "caption": "Family photography in Madurai",
       "alt": "Family photography in Madurai by Rak Studios Madurai",
       "src": "/assets/gallery/photo-036.jpg"
-    },
-    {
-      "category": "toddler",
-      "caption": "Toddler photography in Madurai",
-      "alt": "Toddler photography in Madurai by Rak Studios Madurai",
-      "src": "/assets/gallery/photo-037.jpg"
-    },
-    {
-      "category": "newborn",
-      "caption": "Newborn photography in Madurai",
-      "alt": "Newborn photography in Madurai by Rak Studios Madurai",
-      "src": "/assets/gallery/photo-038.jpg"
-    },
-    {
-      "category": "newborn",
-      "caption": "Newborn photography in Madurai",
-      "alt": "Newborn photography in Madurai by Rak Studios Madurai",
-      "src": "/assets/gallery/photo-039.jpg"
-    },
-    {
-      "category": "maternity",
-      "caption": "Maternity photography in Madurai",
-      "alt": "Maternity photography in Madurai by Rak Studios Madurai",
-      "src": "/assets/gallery/photo-040.jpg"
     },
     {
       "category": "family",
@@ -247,94 +523,10 @@
       "src": "/assets/gallery/photo-041.jpg"
     },
     {
-      "category": "maternity",
-      "caption": "Maternity photography in Madurai",
-      "alt": "Maternity photography in Madurai by Rak Studios Madurai",
-      "src": "/assets/gallery/photo-042.jpg"
-    },
-    {
-      "category": "toddler",
-      "caption": "Toddler photography in Madurai",
-      "alt": "Toddler photography in Madurai by Rak Studios Madurai",
-      "src": "/assets/gallery/photo-043.jpg"
-    },
-    {
-      "category": "newborn",
-      "caption": "Newborn photography in Madurai",
-      "alt": "Newborn photography in Madurai by Rak Studios Madurai",
-      "src": "/assets/gallery/photo-044.jpg"
-    },
-    {
-      "category": "newborn",
-      "caption": "Newborn photography in Madurai",
-      "alt": "Newborn photography in Madurai by Rak Studios Madurai",
-      "src": "/assets/gallery/photo-045.jpg"
-    },
-    {
-      "category": "maternity",
-      "caption": "Maternity photography in Madurai",
-      "alt": "Maternity photography in Madurai by Rak Studios Madurai",
-      "src": "/assets/gallery/photo-046.jpg"
-    },
-    {
-      "category": "newborn",
-      "caption": "Newborn photography in Madurai",
-      "alt": "Newborn photography in Madurai by Rak Studios Madurai",
-      "src": "/assets/gallery/photo-047.jpg"
-    },
-    {
-      "category": "newborn",
-      "caption": "Newborn photography in Madurai",
-      "alt": "Newborn photography in Madurai by Rak Studios Madurai",
-      "src": "/assets/gallery/photo-048.jpg"
-    },
-    {
-      "category": "toddler",
-      "caption": "Toddler photography in Madurai",
-      "alt": "Toddler photography in Madurai by Rak Studios Madurai",
-      "src": "/assets/gallery/photo-049.jpg"
-    },
-    {
-      "category": "newborn",
-      "caption": "Newborn photography in Madurai",
-      "alt": "Newborn photography in Madurai by Rak Studios Madurai",
-      "src": "/assets/gallery/photo-050.jpg"
-    },
-    {
-      "category": "maternity",
-      "caption": "Maternity photography in Madurai",
-      "alt": "Maternity photography in Madurai by Rak Studios Madurai",
-      "src": "/assets/gallery/photo-051.jpg"
-    },
-    {
-      "category": "toddler",
-      "caption": "Toddler photography in Madurai",
-      "alt": "Toddler photography in Madurai by Rak Studios Madurai",
-      "src": "/assets/gallery/photo-052.jpg"
-    },
-    {
       "category": "family",
       "caption": "Family photography in Madurai",
       "alt": "Family photography in Madurai by Rak Studios Madurai",
       "src": "/assets/gallery/photo-053.jpg"
-    },
-    {
-      "category": "maternity",
-      "caption": "Maternity photography in Madurai",
-      "alt": "Maternity photography in Madurai by Rak Studios Madurai",
-      "src": "/assets/gallery/photo-054.jpg"
-    },
-    {
-      "category": "toddler",
-      "caption": "Toddler photography in Madurai",
-      "alt": "Toddler photography in Madurai by Rak Studios Madurai",
-      "src": "/assets/gallery/photo-055.jpg"
-    },
-    {
-      "category": "newborn",
-      "caption": "Newborn photography in Madurai",
-      "alt": "Newborn photography in Madurai by Rak Studios Madurai",
-      "src": "/assets/gallery/photo-056.jpg"
     },
     {
       "category": "family",
@@ -343,64 +535,10 @@
       "src": "/assets/gallery/photo-057.jpg"
     },
     {
-      "category": "toddler",
-      "caption": "Toddler photography in Madurai",
-      "alt": "Toddler photography in Madurai by Rak Studios Madurai",
-      "src": "/assets/gallery/photo-058.jpg"
-    },
-    {
-      "category": "maternity",
-      "caption": "Maternity photography in Madurai",
-      "alt": "Maternity photography in Madurai by Rak Studios Madurai",
-      "src": "/assets/gallery/photo-059.jpg"
-    },
-    {
-      "category": "maternity",
-      "caption": "Maternity photography in Madurai",
-      "alt": "Maternity photography in Madurai by Rak Studios Madurai",
-      "src": "/assets/gallery/photo-060.jpg"
-    },
-    {
-      "category": "toddler",
-      "caption": "Toddler photography in Madurai",
-      "alt": "Toddler photography in Madurai by Rak Studios Madurai",
-      "src": "/assets/gallery/photo-061.jpg"
-    },
-    {
       "category": "family",
       "caption": "Family photography in Madurai",
       "alt": "Family photography in Madurai by Rak Studios Madurai",
       "src": "/assets/gallery/photo-062.jpg"
-    },
-    {
-      "category": "toddler",
-      "caption": "Toddler photography in Madurai",
-      "alt": "Toddler photography in Madurai by Rak Studios Madurai",
-      "src": "/assets/gallery/photo-063.jpg"
-    },
-    {
-      "category": "toddler",
-      "caption": "Toddler photography in Madurai",
-      "alt": "Toddler photography in Madurai by Rak Studios Madurai",
-      "src": "/assets/gallery/photo-064.jpg"
-    },
-    {
-      "category": "toddler",
-      "caption": "Toddler photography in Madurai",
-      "alt": "Toddler photography in Madurai by Rak Studios Madurai",
-      "src": "/assets/gallery/photo-065.jpg"
-    },
-    {
-      "category": "newborn",
-      "caption": "Newborn photography in Madurai",
-      "alt": "Newborn photography in Madurai by Rak Studios Madurai",
-      "src": "/assets/gallery/photo-066.jpg"
-    },
-    {
-      "category": "toddler",
-      "caption": "Toddler photography in Madurai",
-      "alt": "Toddler photography in Madurai by Rak Studios Madurai",
-      "src": "/assets/gallery/photo-067.jpg"
     },
     {
       "category": "family",
@@ -415,36 +553,6 @@
       "src": "/assets/gallery/photo-069.jpg"
     },
     {
-      "category": "toddler",
-      "caption": "Toddler photography in Madurai",
-      "alt": "Toddler photography in Madurai by Rak Studios Madurai",
-      "src": "/assets/gallery/photo-070.jpg"
-    },
-    {
-      "category": "maternity",
-      "caption": "Maternity photography in Madurai",
-      "alt": "Maternity photography in Madurai by Rak Studios Madurai",
-      "src": "/assets/gallery/photo-071.jpg"
-    },
-    {
-      "category": "newborn",
-      "caption": "Newborn photography in Madurai",
-      "alt": "Newborn photography in Madurai by Rak Studios Madurai",
-      "src": "/assets/gallery/photo-072.jpg"
-    },
-    {
-      "category": "toddler",
-      "caption": "Toddler photography in Madurai",
-      "alt": "Toddler photography in Madurai by Rak Studios Madurai",
-      "src": "/assets/gallery/photo-073.jpg"
-    },
-    {
-      "category": "toddler",
-      "caption": "Toddler photography in Madurai",
-      "alt": "Toddler photography in Madurai by Rak Studios Madurai",
-      "src": "/assets/gallery/photo-074.jpg"
-    },
-    {
       "category": "family",
       "caption": "Family photography in Madurai",
       "alt": "Family photography in Madurai by Rak Studios Madurai",
@@ -457,40 +565,10 @@
       "src": "/assets/gallery/photo-076.jpg"
     },
     {
-      "category": "toddler",
-      "caption": "Toddler photography in Madurai",
-      "alt": "Toddler photography in Madurai by Rak Studios Madurai",
-      "src": "/assets/gallery/photo-077.jpg"
-    },
-    {
       "category": "family",
       "caption": "Family photography in Madurai",
       "alt": "Family photography in Madurai by Rak Studios Madurai",
       "src": "/assets/gallery/photo-078.jpg"
-    },
-    {
-      "category": "newborn",
-      "caption": "Newborn photography in Madurai",
-      "alt": "Newborn photography in Madurai by Rak Studios Madurai",
-      "src": "/assets/gallery/photo-079.jpg"
-    },
-    {
-      "category": "toddler",
-      "caption": "Toddler photography in Madurai",
-      "alt": "Toddler photography in Madurai by Rak Studios Madurai",
-      "src": "/assets/gallery/photo-080.jpg"
-    },
-    {
-      "category": "newborn",
-      "caption": "Newborn photography in Madurai",
-      "alt": "Newborn photography in Madurai by Rak Studios Madurai",
-      "src": "/assets/gallery/photo-081.jpg"
-    },
-    {
-      "category": "toddler",
-      "caption": "Toddler photography in Madurai",
-      "alt": "Toddler photography in Madurai by Rak Studios Madurai",
-      "src": "/assets/gallery/photo-082.jpg"
     },
     {
       "category": "family",
@@ -499,58 +577,10 @@
       "src": "/assets/gallery/photo-083.jpg"
     },
     {
-      "category": "toddler",
-      "caption": "Toddler photography in Madurai",
-      "alt": "Toddler photography in Madurai by Rak Studios Madurai",
-      "src": "/assets/gallery/photo-084.jpg"
-    },
-    {
-      "category": "newborn",
-      "caption": "Newborn photography in Madurai",
-      "alt": "Newborn photography in Madurai by Rak Studios Madurai",
-      "src": "/assets/gallery/photo-085.jpg"
-    },
-    {
-      "category": "toddler",
-      "caption": "Toddler photography in Madurai",
-      "alt": "Toddler photography in Madurai by Rak Studios Madurai",
-      "src": "/assets/gallery/photo-086.jpg"
-    },
-    {
-      "category": "maternity",
-      "caption": "Maternity photography in Madurai",
-      "alt": "Maternity photography in Madurai by Rak Studios Madurai",
-      "src": "/assets/gallery/photo-087.jpg"
-    },
-    {
       "category": "family",
       "caption": "Family photography in Madurai",
       "alt": "Family photography in Madurai by Rak Studios Madurai",
       "src": "/assets/gallery/photo-088.jpg"
-    },
-    {
-      "category": "toddler",
-      "caption": "Toddler photography in Madurai",
-      "alt": "Toddler photography in Madurai by Rak Studios Madurai",
-      "src": "/assets/gallery/photo-089.jpg"
-    },
-    {
-      "category": "newborn",
-      "caption": "Newborn photography in Madurai",
-      "alt": "Newborn photography in Madurai by Rak Studios Madurai",
-      "src": "/assets/gallery/photo-090.jpg"
-    },
-    {
-      "category": "toddler",
-      "caption": "Toddler photography in Madurai",
-      "alt": "Toddler photography in Madurai by Rak Studios Madurai",
-      "src": "/assets/gallery/photo-091.jpg"
-    },
-    {
-      "category": "maternity",
-      "caption": "Maternity photography in Madurai",
-      "alt": "Maternity photography in Madurai by Rak Studios Madurai",
-      "src": "/assets/gallery/photo-092.jpg"
     },
     {
       "category": "family",
@@ -565,40 +595,10 @@
       "src": "/assets/gallery/photo-094.jpg"
     },
     {
-      "category": "toddler",
-      "caption": "Toddler photography in Madurai",
-      "alt": "Toddler photography in Madurai by Rak Studios Madurai",
-      "src": "/assets/gallery/photo-095.jpg"
-    },
-    {
-      "category": "toddler",
-      "caption": "Toddler photography in Madurai",
-      "alt": "Toddler photography in Madurai by Rak Studios Madurai",
-      "src": "/assets/gallery/photo-096.jpg"
-    },
-    {
-      "category": "toddler",
-      "caption": "Toddler photography in Madurai",
-      "alt": "Toddler photography in Madurai by Rak Studios Madurai",
-      "src": "/assets/gallery/photo-097.jpg"
-    },
-    {
-      "category": "maternity",
-      "caption": "Maternity photography in Madurai",
-      "alt": "Maternity photography in Madurai by Rak Studios Madurai",
-      "src": "/assets/gallery/photo-098.jpg"
-    },
-    {
       "category": "family",
       "caption": "Family photography in Madurai",
       "alt": "Family photography in Madurai by Rak Studios Madurai",
       "src": "/assets/gallery/photo-099.jpg"
-    },
-    {
-      "category": "toddler",
-      "caption": "Toddler photography in Madurai",
-      "alt": "Toddler photography in Madurai by Rak Studios Madurai",
-      "src": "/assets/gallery/photo-100.jpg"
     }
   ]
 }
