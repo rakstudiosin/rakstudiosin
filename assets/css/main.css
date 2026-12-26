@@ -74,3 +74,20 @@ input::placeholder,textarea::placeholder{color:#66766c!important}
 /* Fix mobile 3x3 */
 @media(max-width:900px){.carousel{grid-auto-columns:calc((100% - 32px)/3)!important}}
 .carousel .photo h3,.carousel .photo p{display:none}
+
+/* Validation fixes 2026-12-26: clickable pricing, spaced bottom bar, no blank gallery slots, no hero fade */
+section{animation:none!important;opacity:1!important;transform:none!important}
+.hero,.hero-copy,.hero-photo{animation:none!important;opacity:1!important}
+.pricing-card{display:block;text-decoration:none;color:inherit}
+.pricing-card article{height:100%;cursor:pointer}
+.pricing-card:hover article,.pricing-card:focus-visible article{transform:translateY(-6px);box-shadow:0 30px 70px rgba(0,0,0,.14)}
+.pricing-more{font-weight:900;color:#486252!important}
+.filters button.active{background:#7f9c86!important;color:#fff!important}
+.carousel{grid-template-columns:none!important;grid-auto-flow:column!important;grid-auto-columns:calc((100% - 32px)/3)!important}
+.carousel .photo[style*="display: none"]{display:none!important}
+.mobile-bar{display:none}
+@media(max-width:700px){
+  body{padding-bottom:84px}
+  .mobile-bar{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;position:fixed;left:12px;right:12px;bottom:12px;z-index:40;background:#000;border-radius:999px;padding:8px;box-shadow:0 18px 40px rgba(0,0,0,.22)}
+  .mobile-bar a{color:#fff!important;text-align:center;padding:12px 6px;text-decoration:none;font-weight:900;border-radius:999px;background:rgba(255,255,255,.12)}
+}
