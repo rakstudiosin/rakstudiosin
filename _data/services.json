@@ -1,22 +1,24 @@
-[
-  {
-    "title": "Maternity",
-    "text": "Best around 28\u201332 weeks. Gowns, makeup and hair options available.",
-    "url": "/maternity-photography-madurai/"
-  },
-  {
-    "title": "Newborn",
-    "text": "Gentle setups for babies 7\u201330 days old, with timeless portraits.",
-    "url": "/newborn-photography-madurai/"
-  },
-  {
-    "title": "Toddler",
-    "text": "Sitter and toddler sessions from 4 months, playful and patient.",
-    "url": "/toddler-photography-madurai/"
-  },
-  {
-    "title": "Family",
-    "text": "Lifestyle family portraits that feel like your own story.",
-    "url": "/family-photography-madurai/"
-  }
-]
+{
+  "services": [
+    {
+      "title": "Maternity",
+      "text": "Best around 28–32 weeks. Gowns, makeup and hair options available.",
+      "url": "/maternity-photography-madurai/"
+    },
+    {
+      "title": "Newborn",
+      "text": "Gentle setups for babies 7–30 days old, with timeless portraits.",
+      "url": "/newborn-photography-madurai/"
+    },
+    {
+      "title": "Toddler",
+      "text": "Sitter and toddler sessions from 4 months, playful and patient.",
+      "url": "/toddler-photography-madurai/"
+    },
+    {
+      "title": "Family",
+      "text": "Lifestyle family portraits that feel like your own story.",
+      "url": "/family-photography-madurai/"
+    }
+  ]
+}

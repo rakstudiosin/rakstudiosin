@@ -1,0 +1,100 @@
+# Rak Studios Decap CMS
+# OAuth: GitHub backend needs an OAuth proxy (e.g. Cloudflare Worker
+# decap-cms-github-oauth-provider). After deploying it, uncomment and set:
+# backend:
+#   base_url: https://YOUR-WORKER.workers.dev
+#   auth_endpoint: auth
+# GitHub OAuth App callback URL must be https://YOUR-WORKER.workers.dev/callback
+backend:
+  name: github
+  repo: rakstudiosin/rakstudiosin
+  branch: main
+  # base_url: https://YOUR-WORKER.workers.dev
+  # auth_endpoint: auth
+media_folder: assets/gallery
+public_folder: /rakstudiosin/assets/gallery
+publish_mode: simple
+collections:
+  - name: gallery
+    label: Gallery
+    files:
+      - name: gallery
+        label: Gallery Photos (add / remove / drag to reorder; add one entry per photo and tag each)
+        file: _data/gallery.json
+        fields:
+          - label: Photos
+            name: photos
+            widget: list
+            summary: "{{category}} - {{caption}}"
+            fields:
+              - label: Category (tag)
+                name: category
+                widget: select
+                options: [maternity, newborn, toddler, family]
+              - {label: Caption, name: caption, widget: string, required: false}
+              - {label: Alt text, name: alt, widget: string, required: false}
+              - {label: Photo, name: src, widget: image}
+  - name: site
+    label: Site Settings
+    files:
+      - name: site
+        label: Site
+        file: _data/site.json
+        fields:
+          - {label: Brand, name: brand, widget: string}
+          - {label: Tagline, name: tagline, widget: string}
+          - {label: Location, name: location, widget: string}
+          - {label: Phone, name: phone, widget: string, required: false}
+          - {label: WhatsApp number, name: whatsapp, widget: string}
+          - {label: Instagram URL, name: instagram, widget: string}
+          - {label: Hero text, name: heroText, widget: text}
+          - label: Theme colours
+            name: theme
+            widget: object
+            fields:
+              - {label: Ivory, name: ivory, widget: color, required: false}
+              - {label: Sage, name: sage, widget: color, required: false}
+              - {label: Blush, name: blush, widget: color, required: false}
+              - {label: Rose, name: rose, widget: color, required: false}
+              - {label: Gold, name: gold, widget: color, required: false}
+          - label: Trust points
+            name: trust
+            widget: list
+            fields:
+              - {label: Title, name: title, widget: string}
+              - {label: Text, name: text, widget: string}
+      - name: services
+        label: Services
+        file: _data/services.json
+        fields:
+          - label: Services
+            name: services
+            widget: list
+            summary: "{{title}}"
+            fields:
+              - {label: Title, name: title, widget: string}
+              - {label: Text, name: text, widget: text}
+              - {label: Page URL, name: url, widget: string}
+      - name: pricing
+        label: Pricing
+        file: _data/pricing.json
+        fields:
+          - label: Pricing cards
+            name: pricing
+            widget: list
+            summary: "{{title}}"
+            fields:
+              - {label: Title, name: title, widget: string}
+              - {label: Details (HTML allowed), name: text, widget: text}
+              - {label: Page URL, name: url, widget: string}
+      - name: faq
+        label: FAQ
+        file: _data/faq.json
+        fields:
+          - label: Questions
+            name: faq
+            widget: list
+            summary: "{{q}}"
+            fields:
+              - {label: Question, name: q, widget: string}
+              - {label: Answer, name: a, widget: text}
