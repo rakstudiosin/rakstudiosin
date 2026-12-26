@@ -11,6 +11,10 @@
     {
       "q": "Do you take weekday shoots?",
       "a": "Yes, weekday shoots are taken too, by appointment."
+    },
+    {
+      "q": "Do you cover events like wedding, birthday shoots?",
+      "a": "No, only in-studio shoots."
     }
   ]
 }
