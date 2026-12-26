@@ -14,7 +14,7 @@ media:
   - name: gallery
     label: Gallery images
     input: assets/gallery
-    output: /rakstudiosin/assets/gallery
+    output: /assets/gallery
 
 settings:
   content:
