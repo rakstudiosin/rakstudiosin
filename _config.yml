@@ -9,3 +9,5 @@ plugins:
   - jekyll-sitemap
 exclude:
   - README.md
+  - ROADMAP.md
+  - admin/config.yml

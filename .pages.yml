@@ -74,11 +74,9 @@ content:
         type: object
         collapsible: true
         fields:
-          - { name: ivory, label: Ivory, type: color }
           - { name: sage, label: Sage, type: color }
-          - { name: blush, label: Blush, type: color }
-          - { name: rose, label: Rose, type: color }
-          - { name: gold, label: Gold, type: color }
+          - { name: black, label: Black, type: color }
+          - { name: white, label: White, type: color }
       - name: trust
         label: Trust points
         type: object
