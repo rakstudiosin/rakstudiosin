@@ -78,3 +78,5 @@ body.dark .trust span,body.dark .pricing-sub,body.dark .reels-hint{color:#b9c8bc
 body.dark .filters button,body.dark details,body.dark input,body.dark select,body.dark textarea{background:#1c2a20;color:#fff;border-color:#2a3a2f}
 body.dark .btn.alt{background:#101812;color:#fff}
 body.dark a{color:#a9c8b0}body.dark .pricing-list li{color:#e8efe9}
+.btn.alt{color:var(--sage-dark);border-color:var(--sage-dark)}
+body.dark .btn.alt{color:#a9c8b0;border-color:#a9c8b0}
