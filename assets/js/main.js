@@ -10,11 +10,6 @@ document.querySelectorAll('.filters button').forEach(b=>b.addEventListener('clic
   const c=document.querySelector('#photos');
   if(c){c.scrollLeft=0;c.scrollTo({left:0,behavior:'auto'});}
 }));
-const pkg=document.getElementById('pkg'),hours=document.getElementById('hours'),gown=document.getElementById('gown'),totalEl=document.getElementById('total');
-if(pkg&&hours&&gown&&totalEl){
-  const card=document.getElementById('estimator'),extraRate=+(card?.dataset.extra||1500),gownRate=+(card?.dataset.gown||2000);const total=()=>{const v=+pkg.value+(Math.max(0,+hours.value||0)*extraRate)+(gown.checked?gownRate:0);totalEl.textContent='\u20B9'+v.toLocaleString('en-IN')};
-  [pkg,hours,gown].forEach(el=>el.addEventListener('input',total));total();
-}
 const due=document.getElementById('due'),calcDue=document.getElementById('calcDue'),dueOut=document.getElementById('dueOut');
 if(due&&calcDue&&dueOut){calcDue.addEventListener('click',()=>{if(!due.value)return;const d=new Date(due.value);const start=new Date(d-84*864e5),end=new Date(d-56*864e5);dueOut.textContent=`Suggested maternity shoot window: ${start.toDateString()} to ${end.toDateString()} (about 28\u201332 weeks).`;});}
 const enquiry=document.getElementById('enquiry');
