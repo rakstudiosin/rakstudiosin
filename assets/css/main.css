@@ -35,3 +35,5 @@ footer{padding:36px;text-align:center;background:#000;color:#fff}footer a{color:
 input[type=checkbox]{width:auto}
 
 html{scroll-padding-top:90px}section[id]{scroll-margin-top:90px}
+
+.offer-banner{background:#7a9a83;color:#fff;text-align:center;padding:10px 16px;font-weight:700}.offer-banner a{color:#fff;text-decoration:underline}
