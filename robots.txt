@@ -3,6 +3,6 @@ layout: null
 ---
 User-agent: *
 Allow: /
-Disallow: /admin/
-Disallow: /admin.html
+Disallow: /ops/
+Disallow: /ops.html
 Sitemap: {{ site.url }}{{ site.baseurl }}/sitemap.xml
