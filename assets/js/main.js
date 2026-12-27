@@ -17,5 +17,5 @@ document.querySelectorAll('.reel-card video').forEach(v=>{v.muted=true;const p=v
 const darkBtn=document.getElementById('darkToggle');
 function setDark(on){document.body.classList.toggle('dark',on);if(darkBtn)darkBtn.textContent=on?'☀️':'🌙';try{localStorage.setItem('rak-dark',on?'1':'0')}catch(e){}}
 let savedDark=null;try{savedDark=localStorage.getItem('rak-dark')}catch(e){}
-setDark(savedDark!==null?savedDark==='1':window.matchMedia('(prefers-color-scheme: dark)').matches);
+setDark(savedDark==='1');
 darkBtn?.addEventListener('click',()=>setDark(!document.body.classList.contains('dark')));
