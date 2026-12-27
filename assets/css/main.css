@@ -64,3 +64,17 @@ section{padding-top:clamp(44px,6vw,76px);padding-bottom:clamp(44px,6vw,76px);scr
 #enquiry{max-width:640px}#enquiry label{font-weight:800}
 footer{background:var(--sage-dark);padding:44px 20px;line-height:2}
 @media(max-width:700px){h1{font-size:56px}h2{font-size:40px}.grid{grid-template-columns:1fr}#photos,.carousel{grid-template-columns:repeat(3,1fr);gap:8px}.photo{border-radius:14px}}
+
+/* dark mode */
+#darkToggle{position:fixed;right:18px;bottom:96px;z-index:50;width:54px;height:54px;border-radius:50%;border:0;background:var(--sage-dark);color:#fff;font-size:24px;cursor:pointer;box-shadow:0 14px 34px rgba(0,0,0,.28)}
+@media(min-width:701px){#darkToggle{bottom:22px}}
+body.dark{background:#101812;color:#e8efe9}
+body.dark .site-header{background:#101812;border-color:#2a3a2f}
+body.dark .logo,body.dark .main-nav a,body.dark h1,body.dark h2,body.dark h3{color:#fff}
+body.dark .hero{background:linear-gradient(135deg,#101812,#1c2a20)}
+body.dark .hero-copy p{color:#d7e2d9}
+body.dark .trust div,body.dark article,body.dark .card{background:#1c2a20;border-color:#2a3a2f;color:#e8efe9}
+body.dark .trust span,body.dark .pricing-sub,body.dark .reels-hint{color:#b9c8bc}
+body.dark .filters button,body.dark details,body.dark input,body.dark select,body.dark textarea{background:#1c2a20;color:#fff;border-color:#2a3a2f}
+body.dark .btn.alt{background:#101812;color:#fff}
+body.dark a{color:#a9c8b0}body.dark .pricing-list li{color:#e8efe9}
