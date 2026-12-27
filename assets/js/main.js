@@ -1,15 +1,11 @@
 const nav=document.querySelector('.main-nav');
 document.querySelector('.menu-btn')?.addEventListener('click',()=>nav?.classList.toggle('open'));
 nav?.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>nav.classList.remove('open')));
-document.querySelectorAll('.filters button').forEach(b=>b.addEventListener('click',()=>{
-  document.querySelectorAll('.filters button').forEach(x=>x.classList.toggle('active',x===b));
-  document.querySelectorAll('#photos .photo').forEach(p=>{
-    const show=b.dataset.f==='all'||p.dataset.category===b.dataset.f;
-    p.style.display=show?'':'none';
-  });
-  const c=document.querySelector('#photos');
-  if(c){c.scrollLeft=0;c.scrollTo({left:0,behavior:'auto'});}
-}));
+let galleryFilter='all',galleryLimit=9;
+function renderGallery(){let shown=0,total=0;document.querySelectorAll('#photos .photo').forEach(p=>{const match=galleryFilter==='all'||p.dataset.category===galleryFilter;if(match)total++;const show=match&&shown<galleryLimit;if(show)shown++;p.style.display=show?'':'none';});const btn=document.getElementById('showMore');if(btn)btn.style.display=total>galleryLimit?'block':'none';}
+document.querySelectorAll('.filters button').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.filters button').forEach(x=>x.classList.toggle('active',x===b));galleryFilter=b.dataset.f;galleryLimit=9;renderGallery();}));
+document.getElementById('showMore')?.addEventListener('click',()=>{galleryLimit+=9;renderGallery();});
+renderGallery();
 const due=document.getElementById('due'),calcDue=document.getElementById('calcDue'),dueOut=document.getElementById('dueOut');
 if(due&&calcDue&&dueOut){calcDue.addEventListener('click',()=>{if(!due.value)return;const d=new Date(due.value);const start=new Date(d-84*864e5),end=new Date(d-56*864e5);dueOut.textContent=`Suggested maternity shoot window: ${start.toDateString()} to ${end.toDateString()} (about 28\u201332 weeks).`;});}
 const enquiry=document.getElementById('enquiry');
