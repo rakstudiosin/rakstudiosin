@@ -6,8 +6,8 @@
 # the site (usually 1-10 minutes) — no coding needed.
 #
 # Media: files stored in assets/gallery, saved in content as
-# /assets/gallery/<file>. Templates use relative_url, so the
-# /rakstudiosin baseurl is added on the test site automatically.
+# /assets/gallery/<file>. Site is served from rakstudios.in
+# (empty baseurl); templates use relative_url.
 
 media:
   - name: gallery-images
