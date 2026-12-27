@@ -11,3 +11,5 @@ if(due&&calcDue&&dueOut){calcDue.addEventListener('click',()=>{if(!due.value)ret
 const enquiry=document.getElementById('enquiry');
 if(enquiry){enquiry.addEventListener('submit',e=>{e.preventDefault();const data=Object.fromEntries(new FormData(e.target));const lines=['Hi Rak Studios, I am '+data.name+'.','Package / shoot: '+data.type];if(data.msg)lines.push(data.msg);location.href=`https://wa.me/919791747531?text=${encodeURIComponent(lines.join('\n'))}`;});}
 
+
+document.querySelectorAll('.reel-card video').forEach(v=>{v.muted=true;const p=v.play();if(p)p.catch(()=>{});});
