@@ -13,5 +13,5 @@ document.querySelectorAll('.filters button').forEach(b=>b.addEventListener('clic
 const due=document.getElementById('due'),calcDue=document.getElementById('calcDue'),dueOut=document.getElementById('dueOut');
 if(due&&calcDue&&dueOut){calcDue.addEventListener('click',()=>{if(!due.value)return;const d=new Date(due.value);const start=new Date(d-84*864e5),end=new Date(d-56*864e5);dueOut.textContent=`Suggested maternity shoot window: ${start.toDateString()} to ${end.toDateString()} (about 28\u201332 weeks).`;});}
 const enquiry=document.getElementById('enquiry');
-if(enquiry){enquiry.addEventListener('submit',e=>{e.preventDefault();const data=Object.fromEntries(new FormData(e.target));const lines=['Hi Rak Studios, I am '+data.name+'.','Phone / WhatsApp: '+data.phone,'Package / shoot: '+data.type];if(data.msg)lines.push(data.msg);location.href=`https://wa.me/919791747531?text=${encodeURIComponent(lines.join('\n'))}`;});}
+if(enquiry){enquiry.addEventListener('submit',e=>{e.preventDefault();const data=Object.fromEntries(new FormData(e.target));const lines=['Hi Rak Studios, I am '+data.name+'.','Package / shoot: '+data.type];if(data.msg)lines.push(data.msg);location.href=`https://wa.me/919791747531?text=${encodeURIComponent(lines.join('\n'))}`;});}
 
