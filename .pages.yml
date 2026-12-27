@@ -15,7 +15,7 @@ media:
     input: assets/gallery
     output: /assets/gallery
   - name: reel-videos
-    label: Reel videos
+    label: Story videos
     input: assets/reels
     output: /assets/reels
     extensions: [mp4, mov, webm, jpg, jpeg, png, webp]
@@ -146,7 +146,7 @@ content:
           - { name: a, label: Answer, type: text }
 
   - name: reels
-    label: Reels (upload video)
+    label: Stories (upload video)
     type: file
     path: _data/reels-cms.json
     fields:
