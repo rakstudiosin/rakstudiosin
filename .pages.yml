@@ -117,9 +117,10 @@ content:
             collapsed: true
             summary: "{fields.title}"
         fields:
-          - { name: title, label: Title, type: string, required: true }
+          - { name: title, label: Title (short, e.g. Maternity), type: string, required: true }
+          - { name: subtitle, label: Subtitle (e.g. 28–32 weeks), type: string }
           - name: text
-            label: Details (HTML allowed, e.g. <strong> and <br>)
+            label: Details (one package per line, separate lines with <br>; wrap package + price in <strong>)
             type: text
           - { name: url, label: Page URL, type: string }
 

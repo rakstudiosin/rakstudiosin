@@ -1,27 +1,32 @@
 {
   "pricing": [
     {
-      "title": "Maternity · 28–32 weeks",
+      "title": "Maternity",
+      "subtitle": "28–32 weeks",
       "text": "<strong>Basic ₹9,000</strong> — your own makeup, 1 outfit, 10+ processed images, 1 hour<br><strong>Standard ₹13,000</strong> — 1–2 outfits, makeup + hair, 15+ images, 2.5 hours<br>Extra hour ₹1,500 · Gown rental ₹2,000",
       "url": "/maternity-photography-madurai/"
     },
     {
-      "title": "Newborn · 7–30 days",
+      "title": "Newborn",
+      "subtitle": "7–30 days",
       "text": "<strong>Basic ₹12,000</strong> — 2 creative setups + timeless portraits, 15 processed images, 1.5 hours<br><strong>Premium ₹14,000</strong> — 3 setups + timeless portraits, 20+ processed images, 3 hours",
       "url": "/newborn-photography-madurai/"
     },
     {
-      "title": "Sitter / Toddler · 4 months+",
+      "title": "Toddler",
+      "subtitle": "4 months+",
       "text": "<strong>Basic ₹8,000</strong> — 1 creative setup + timeless portraits, 15 processed images, 1.5 hours<br><strong>Premium ₹12,000</strong> — 2 creative setups + timeless portraits, 20+ processed images, 3 hours<br>Premium not recommended if baby cannot sit unassisted",
       "url": "/toddler-photography-madurai/"
     },
     {
-      "title": "Family Portrait",
+      "title": "Family",
+      "subtitle": "Portrait",
       "text": "<strong>₹8,000</strong> — 1 lifestyle setup, 10+ processed images, 1.5 hours",
       "url": "/family-photography-madurai/"
     },
     {
-      "title": "Whitespace Studio Hire",
+      "title": "Whitespace",
+      "subtitle": "Studio hire",
       "text": "<strong>₹1,500/hour</strong><br>Minimum booking: 2 hours<br>Natural light peak 10 AM–3 PM",
       "url": "/whitespace-studio-hire-madurai/"
     }
