@@ -14,6 +14,11 @@ media:
     label: Gallery images
     input: assets/gallery
     output: /assets/gallery
+  - name: reel-videos
+    label: Reel videos
+    input: assets/reels
+    output: /assets/reels
+    extensions: [mp4, mov, webm, jpg, jpeg, png, webp]
 
 settings:
   content:
@@ -139,3 +144,34 @@ content:
         fields:
           - { name: q, label: Question, type: string, required: true }
           - { name: a, label: Answer, type: text }
+
+  - name: reels
+    label: Reels (upload video)
+    type: file
+    path: _data/reels-cms.json
+    fields:
+      - name: videos
+        label: Videos (add / remove / reorder)
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{fields.title}"
+        fields:
+          - name: title
+            label: Title (optional)
+            type: string
+          - name: video
+            label: Video (MP4)
+            type: file
+            required: true
+            options:
+              media: reel-videos
+          - name: cover
+            label: Cover image (optional)
+            type: image
+            options:
+              media: reel-videos
+          - name: instagram
+            label: Instagram Reel link (optional)
+            type: string
